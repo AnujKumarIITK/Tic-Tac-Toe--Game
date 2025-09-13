@@ -1,0 +1,89 @@
+/* CSS File style.css */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(assests/background-image.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    height: 100%;
+    min-height: 100vh;
+}
+
+
+h1 {
+    background-color: rgb(16, 99, 151);
+    color: lightcyan;
+    font-size: 2.5rem;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+    font-size: 8vmin;
+    color: rgb(27, 23, 23);
+    background-color: white;
+}
+
+#reset-btn {
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: rgb(27, 121, 179);
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.8);
+    color: lightcyan;
+    border-radius: 1rem;
+}
+
+#new-btn {
+    padding: 0.5rem;
+    font-size: 1rem;
+    background-color: rgb(27, 121, 179);
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.8);
+    color: lightcyan;
+    border-radius: 1rem;
+}
+
+#msg {
+    font-size: 5vmin;
+    color: lightcyan;
+}
+
+.msg-container {
+    margin-top: 1.5vmin;
+    height: 10vmin;
+}
+
+.hide {
+    display: none;
+}
+
+
